@@ -35,7 +35,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-apple = ["mlx==0.32.4; sys_platform == 'darwin' and platform_machine == 'arm64'"]
+apple = ["mlx==0.32.5; sys_platform == 'darwin' and platform_machine == 'arm64'"]
 dev = [
     "pytest>=7.0.0",
     "pytest-cov>=4.0.0",
