@@ -27,7 +27,7 @@ cycler==0.12.1
     # via matplotlib
 distlib==0.4.4
     # via virtualenv
-filelock==4.2.10
+filelock==4.3.0
     # via
     #   python-discovery
     #   virtualenv
